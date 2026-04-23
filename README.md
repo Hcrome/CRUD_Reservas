@@ -44,7 +44,7 @@ El sistema de Reservas valida las **Foreign Keys**, asegurando que no se pueda c
 
 1.  **Base de Datos**: Importar el script SQL adjunto para crear las tablas `recurso`, `usuario`, `horario` y `reserva`.
 2.  **Conexión**: Configurar las credenciales de MySQL en la clase `Conexion.java` (Host, Puerto, Usuario y Contraseña).
-3.  **Ejecución**: Ejecutar la clase `Main.java` para iniciar la interfaz de JavaFX.
+3.  **Ejecución**: Ejecutar la clase `Launcher.java` para iniciar la interfaz de JavaFX.
 
 ---
 Adrián Andrés García Bernabeu
