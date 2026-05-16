@@ -1,4 +1,5 @@
 # 🏨 Sistema de Gestión de Reservas (CRUD JavaFX)
+[Video presentacion final proyecto intermodular](https://gvaedu-my.sharepoint.com/:v:/g/personal/adrgarber2_alu_edu_gva_es/IQDSaZSR9eYET7iDNN_KO0XKAc6G_NJmckmaDOQW6101ux0?e=mLkfQJ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 Este es un proyecto de escritorio desarrollado en **Java** utilizando **JavaFX** para la interfaz gráfica y **MySQL** como motor de base de datos. La aplicación permite gestionar de forma integral un sistema de reservas, usuarios, recursos y sus horarios.
 
